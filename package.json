@@ -1,0 +1,21 @@
+{
+  "name": "mock-server",
+  "version": "1.0.0",
+  "description": "Local Mock Server",
+  "repository": {
+    "type": "git",
+    "url": "<git-repo>"
+  },
+  "license": "UNLICENSED",
+  "author": "Nick",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "test": "test"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
